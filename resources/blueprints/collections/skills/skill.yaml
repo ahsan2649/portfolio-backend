@@ -1,0 +1,60 @@
+title: Skill
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: icon
+            field:
+              container: assets
+              max_files: 1
+              type: assets
+              display: Icon
+              width: 25
+              listable: true
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              width: 75
+              validate:
+                - required
+          -
+            handle: type
+            field:
+              options:
+                -
+                  key: Languages
+                  value: null
+                -
+                  key: Frameworks
+                  value: null
+                -
+                  key: Tools
+                  value: null
+              type: select
+              display: Type
+              width: 50
+              listable: true
+          -
+            handle: categories
+            field:
+              taxonomies:
+                - skill_categories
+              type: terms
+              display: Categories
+              width: 50
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: 'max:200'

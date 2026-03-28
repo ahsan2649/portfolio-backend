@@ -1,7 +1,6 @@
 <?php
 
 return [
-
     /*
     |--------------------------------------------------------------------------
     | API
@@ -15,19 +14,19 @@ return [
     |
     */
 
-    'enabled' => env('STATAMIC_API_ENABLED', false),
+    "enabled" => env("STATAMIC_API_ENABLED", false),
 
-    'resources' => [
-        'collections' => false,
-        'navs' => false,
-        'taxonomies' => false,
-        'assets' => false,
-        'globals' => false,
-        'forms' => false,
-        'users' => false,
+    "resources" => [
+        "collections" => true,
+        "navs" => false,
+        "taxonomies" => true,
+        "assets" => false,
+        "globals" => false,
+        "forms" => false,
+        "users" => false,
     ],
 
-    'route' => env('STATAMIC_API_ROUTE', 'api'),
+    "route" => env("STATAMIC_API_ROUTE", "api"),
 
     /*
     |--------------------------------------------------------------------------
@@ -39,7 +38,7 @@ return [
     |
     */
 
-    'auth_token' => env('STATAMIC_API_AUTH_TOKEN'),
+    "auth_token" => env("STATAMIC_API_AUTH_TOKEN"),
 
     /*
     |--------------------------------------------------------------------------
@@ -52,7 +51,7 @@ return [
     |
     */
 
-    'middleware' => env('STATAMIC_API_MIDDLEWARE', 'api'),
+    "middleware" => env("STATAMIC_API_MIDDLEWARE", "api"),
 
     /*
     |--------------------------------------------------------------------------
@@ -63,7 +62,7 @@ return [
     |
     */
 
-    'pagination_size' => 50,
+    "pagination_size" => 50,
 
     /*
     |--------------------------------------------------------------------------
@@ -78,8 +77,8 @@ return [
     |
     */
 
-    'cache' => [
-        'expiry' => 60,
+    "cache" => [
+        "expiry" => 60,
     ],
 
     /*
@@ -92,8 +91,7 @@ return [
     |
     */
 
-    'excluded_keys' => [
+    "excluded_keys" => [
         //
     ],
-
 ];

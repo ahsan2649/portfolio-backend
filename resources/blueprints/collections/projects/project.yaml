@@ -1,0 +1,76 @@
+title: Project
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              width: 33
+              validate:
+                - required
+          -
+            handle: cover
+            field:
+              container: assets
+              max_files: 1
+              type: assets
+              display: Cover
+              width: 66
+              listable: true
+          -
+            handle: content
+            field:
+              type: markdown
+              display: Content
+              localizable: true
+          -
+            handle: media
+            field:
+              container: assets
+              type: assets
+              display: Media
+          -
+            handle: categories
+            field:
+              taxonomies:
+                - skill_categories
+              type: terms
+              display: Categories
+              width: 50
+          -
+            handle: skills
+            field:
+              collections:
+                - skills
+              type: entries
+              display: Skills
+              width: 50
+              listable: true
+          -
+            handle: case_study
+            field:
+              collections:
+                - case_studies
+              type: entries
+              display: 'Case Study'
+          -
+            handle: video
+            field:
+              type: video
+              display: Video
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: 'max:200'

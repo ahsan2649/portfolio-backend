@@ -2,3 +2,37 @@ name: 'Alif Ahsan Nibir'
 super: true
 id: 784408e1-bd32-48fe-a801-f821a4fbd97a
 password_hash: $2y$12$lL6oC1jVGkjpbasUPOIDhOCSvrgfDFXIPg.Jjn9Z7BXqGakEDY7/.
+preferences:
+  collections:
+    listing_mode: grid
+    skills:
+      after_save: listing
+      view: list
+      columns:
+        - icon
+        - title
+        - type
+        - categories
+    projects:
+      after_save: listing
+      view: list
+      columns:
+        - cover
+        - title
+        - skills
+        - categories
+        - content
+        - video
+    case_studies:
+      after_save: listing
+      view: list
+      columns:
+        - title
+        - slug
+        - status
+        - project
+  taxonomies:
+    skill_categories:
+      after_save: create_another
+  assets:
+    editor_checkerboard_mode: light
